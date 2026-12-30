@@ -19,7 +19,7 @@
 ### M1 · Discovery
 
 <p align="center">
-  <img src="Assets/M1" width="100%" alt="M1">
+  <img src="Assets/M1" width="100%" alt="M1.jpg">
 </p>
 
 Recherche et identification d'établissements à partir de critères de recherche, notamment leurs numéros SIRET.
