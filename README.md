@@ -3,34 +3,16 @@
 <table>
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img
-        src="assets/Orvyn-logo"
-        width="100%"
-        alt="Orvyn Logo"
-      >
+      <img src="assets/Orvyn-logo.png" width="100%" alt="Orvyn Logo">
     </td>
     <td width="70%" valign="middle">
-      <h1>ORVYN</h1>
-      <h3>Discover. Enrich. Connect.</h3>
-
-      <p>
-        <strong>ORVYN</strong> est un écosystème dédié à la recherche, à la constitution et à l’enrichissement de bases de données fournisseurs et professionnelles.
-      </p>
-
-      <p>
-        Il regroupe trois modules complémentaires permettant de centraliser les différentes étapes de recherche d'entreprises, d'enrichissement de leurs informations et d'identification de contacts professionnels.
-      </p>
-
-      <p>
-        <strong>M1</strong> · Discovery<br>
-        <strong>M2</strong> · Enrichment<br>
-        <strong>M3</strong> · Contacts
-      </p>
+      <h2>Discover. Enrich. Connect.</h2>
+      <p>ORVYN est un écosystème dédié à la recherche, à la constitution et à l’enrichissement de bases de données fournisseurs et professionnelles.</p>
+      <p>Il regroupe trois modules complémentaires couvrant l'identification des entreprises, l'enrichissement de leurs données et la recherche de contacts professionnels.</p>
+      <p><strong>M1</strong> · Discovery<br><strong>M2</strong> · Enrichment<br><strong>M3</strong> · Contacts</p>
     </td>
   </tr>
 </table>
-
----
 
 ## Modules
 
