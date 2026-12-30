@@ -32,7 +32,7 @@ Moteur de recherche permettant d'identifier et de collecter des entreprises fran
 
 Module d'enrichissement des établissements identifiés par leur SIRET. Il importe les données Excel, actualise les informations disponibles et collecte les données juridiques (JDE) et financières (FDE), notamment via l'API Recherche d'entreprises et, en complément optionnel, societe.com. Il conserve l'historique dans les bases Nexus et exporte les résultats enrichis dans un classeur Excel structuré en deux feuilles : Juridique et Financier FDE.
 
-### M3 · Contacts
+### M3 · Contacts (en cours de dev...)
 
 Recherche et identification de contacts professionnels associés aux entreprises afin de compléter les bases de données.
 
