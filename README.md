@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img src="assets/Logo.png" width="100%" alt="Logo">
+      <img src="assets/Logo" width="100%" alt="Logo">
     </td>
     <td width="70%" valign="middle">
       <h2>Discover. Enrich. Connect.</h2>
@@ -19,7 +19,7 @@
 ### M1 · Discovery
 
 <p align="center">
-  <img src="assets/M1" width="100%" alt="M1">
+  <img src="assets/M1.jpg" width="100%" alt="M1.jpg">
 </p>
 
 Recherche et identification d'établissements à partir de critères de recherche, notamment leurs numéros SIRET.
@@ -27,7 +27,7 @@ Recherche et identification d'établissements à partir de critères de recherch
 ### M2 · Enrichment
 
 <p align="center">
-  <img src="assets/M2" width="100%" alt="M2">
+  <img src="assets/M2.jpg" width="100%" alt="M2.jpg">
 </p>
 
 Enrichissement des données des établissements : informations juridiques, financières et administratives.
