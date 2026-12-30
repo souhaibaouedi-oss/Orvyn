@@ -22,7 +22,7 @@
   <img src="Assets/M1.jpg" width="100%" alt="M1 - Discovery">
 </p>
 
-ORVYN M1 est un moteur de recherche et de collecte d'entreprises françaises permettant de constituer des portefeuilles d'entreprises ciblés par zone géographique et secteur d'activité. Il s'appuie sur les données publiques, applique des règles de validation et de déduplication par SIRET, puis transmet les entreprises collectées au M2 pour leur enrichissement.
+Moteur de recherche permettant d'identifier et de collecter des entreprises françaises selon leur localisation géographique et leur secteur d'activité. Il valide les sièges sociaux, récupère les établissements secondaires disponibles, élimine les doublons par SIRET et classe les résultats dans les bases Nexus.
 
 Point important pour la suite : M1 reste le moteur de découverte initiale. Il ne doit pas devenir responsable de l'enrichissement juridique du M2 ou de la recherche de contacts du M3. Chaque module
 ### M2 · Enrichment
