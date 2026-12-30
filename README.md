@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img src="assets/Logo" width="100%" alt="Logo">
+      <img src="Assets/Logo" width="100%" alt="Logo">
     </td>
     <td width="70%" valign="middle">
       <h2>Discover. Enrich. Connect.</h2>
