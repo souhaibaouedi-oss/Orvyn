@@ -24,14 +24,13 @@
 
 Moteur de recherche permettant d'identifier et de collecter des entreprises françaises selon leur localisation géographique et leur secteur d'activité. Il valide les sièges sociaux, récupère les établissements secondaires disponibles, élimine les doublons par SIRET et classe les résultats dans les bases Nexus.
 
-Point important pour la suite : M1 reste le moteur de découverte initiale. Il ne doit pas devenir responsable de l'enrichissement juridique du M2 ou de la recherche de contacts du M3. Chaque module
 ### M2 · Enrichment
 
 <p align="center">
   <img src="Assets/M2.jpg" width="100%" alt="M2 - Enrichment">
 </p>
 
-Enrichissement des données des établissements : informations juridiques, financières et administratives.
+Module d'enrichissement des établissements identifiés par leur SIRET. Il importe les données Excel, actualise les informations disponibles et collecte les données juridiques (JDE) et financières (FDE), notamment via l'API Recherche d'entreprises et, en complément optionnel, societe.com. Il conserve l'historique dans les bases Nexus et exporte les résultats enrichis dans un classeur Excel structuré en deux feuilles : Juridique et Financier FDE.
 
 ### M3 · Contacts
 
