@@ -34,6 +34,11 @@ Module d'enrichissement des établissements identifiés par leur SIRET. Il impor
 
 ### M3 · Contacts (en cours de dev...)
 
+<p align="center">
+  <img src="Assets/M3.png" width="100%" alt="M3 - Enrichment">
+</p>
+
+
 Recherche et identification de contacts professionnels associés aux entreprises afin de compléter les bases de données.
 
 ---
